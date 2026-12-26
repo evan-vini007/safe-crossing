@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safe Crossing - Gap counter</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <h1>Safe Crossing</h1><span class="tagline">Count the gaps in traffic at one stop</span>
+    <nav><a href="index.html" id="nav-finder">1. Stop finder</a><a class="here" href="gaps.html">2. Gap counter</a><a href="letter.html" id="nav-letter">3. Request letter</a></nav>
+  </div>
+</header>
+<main>
+  <p class="warn safety">This is a survey tool. Never use it to decide when to cross. Stand well back from the road edge, on the footpath side,
+    away from moving traffic. Do not count from the median. Count in daylight with a partner.</p>
+
+  <div class="counter-grid">
+    <section class="panel" aria-labelledby="gc-h">
+      <h2 id="gc-h" style="margin-top:0">Gap counter: <span id="stop-name">no stop selected</span></h2>
+      <p class="small" id="stop-info"></p>
+      <div id="custom-stop" style="display:none" class="note">
+        <p>This stop is not in our map data. Type its details so the count and letter can name it.</p>
+        <p><label>Stop name <input type="text" id="c-name" size="24"></label></p>
+        <p><label>Latitude <input type="number" id="c-lat" step="0.000001" style="width:130px"></label>
+          <label>Longitude <input type="number" id="c-lon" step="0.000001" style="width:130px"></label></p>
+        <p><label>Road name <input type="text" id="c-road" size="20" placeholder="for example NH83"></label></p>
+        <p class="small">Tip: in most phone map apps, long-press the stop to see its latitude and longitude.</p>
+      </div>
+      <p>
+        <label>What are you counting?<br>
+          <select id="stream">
+            <option value="near carriageway">Near carriageway only (divided road)</option>
+            <option value="far carriageway">Far carriageway only (divided road)</option>
+            <option value="both directions">Both directions (road without a median)</option>
+          </select></label>
+      </p>
+      <p><label>Width of what you are counting (m) <input type="number" id="width" step="0.5" min="2" max="40"></label></p>
+      <p class="small">Tap once each time the front of a motor vehicle (including two-wheelers) passes a fixed point, such as the stop sign.
+        A "gap" is the time between two taps. Count for at least 15 minutes.</p>
+
+      <div class="btn-row"><button id="start" class="go">Start count</button> <button id="stop" disabled>Stop</button> <button id="undo" disabled>Undo last tap</button></div>
+      <button class="tap" id="tap" disabled>VEHICLE PASSED</button>
+      <p class="big"><span id="clock">0:00</span> &nbsp; <span id="count">0</span> vehicles</p>
+    </section>
+
+    <section class="panel" aria-labelledby="res-h">
+      <div id="sample-flag"></div>
+      <h2 id="res-h" style="margin-top:0">Results</h2>
+      <div id="results"><p>No count yet.</p></div>
+      <div class="btn-row">
+        <button id="save" disabled>Save on this device</button>
+        <button id="csv" disabled>Export CSV</button>
+        <button id="to-letter" class="go" disabled>Use this count in the letter</button>
+        <button id="load-sample">Load SAMPLE DATA</button>
+        <button type="button" onclick="document.getElementById('import').click()">Import CSV</button>
+        <input type="file" id="import" accept=".csv,text/csv" style="display:none">
+      </div>
+    </section>
+  </div>
+
+  <details id="ew-box" open>
+    <summary>Expected wait when no count is available</summary>
+    <div class="inner">
+      <p class="warn">Calculated estimate, not a field count. It assumes vehicles arrive at random. Real traffic often comes in bunches, so a count on site is better.</p>
+      <p><label>Vehicles per hour (this carriageway) <input type="number" id="ew-q" value="600" min="1" max="6000" step="50" style="width:100px"></label>
+        &nbsp; <label>Gap needed (s) <input type="number" id="ew-t" value="10.2" min="1" max="60" step="0.1" style="width:90px"></label>
+        &nbsp; <button id="ew-go">Calculate</button></p>
+      <p class="big" id="ew-out"></p>
+      <p class="small">Formula: average wait = (e<sup>qT</sup> - qT - 1) / q, where q = vehicles per second and T = gap needed in seconds.
+        10.2 s is the gap an elderly person needs for one 7 m half (0.97 m/s, 3 s delay).</p>
+      <div class="table-wrap"><table id="ew-table"></table></div>
+    </div>
+  </details>
+
+  <details>
+    <summary>Counts saved on this device</summary>
+    <div class="inner">
+      <div id="saved"><p>None.</p></div>
+      <p class="small">Counts are kept in this browser only (local storage). Export a CSV to keep a copy. Nothing is sent anywhere.</p>
+    </div>
+  </details>
+</main>
+<footer>This page needs no internet. Code Rangers, VSB College of Engineering Technical Campus. See README.md for method and limits.</footer>
+<script src="js/data.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/gaps.js"></script>
+</body>
+</html>

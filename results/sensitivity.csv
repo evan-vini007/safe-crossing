@@ -1,0 +1,13 @@
+crossing,width_m,walk_speed_ms,delay_s,gap_needed_s,clear_m_at_50kmh,clear_m_at_60kmh,clear_m_at_80kmh,clear_m_at_100kmh
+one half of a divided road (2 lanes),7.0,0.8,2,10.75,149,179,239,299
+one half of a divided road (2 lanes),7.0,0.8,3,11.75,163,196,261,326
+one half of a divided road (2 lanes),7.0,0.97,2,9.22,128,154,205,256
+one half of a divided road (2 lanes),7.0,0.97,3,10.22,142,170,227,284
+one half of a divided road (2 lanes),7.0,1.25,2,7.6,106,127,169,211
+one half of a divided road (2 lanes),7.0,1.25,3,8.6,119,143,191,239
+4 lanes with no median refuge,14.0,0.8,2,19.5,271,325,433,542
+4 lanes with no median refuge,14.0,0.8,3,20.5,285,342,456,569
+4 lanes with no median refuge,14.0,0.97,2,16.43,228,274,365,456
+4 lanes with no median refuge,14.0,0.97,3,17.43,242,291,387,484
+4 lanes with no median refuge,14.0,1.25,2,13.2,183,220,293,367
+4 lanes with no median refuge,14.0,1.25,3,14.2,197,237,316,394

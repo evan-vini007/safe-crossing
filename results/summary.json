@@ -1,0 +1,38 @@
+{
+ "road": "East Coast Road (SH49), Thiruvanmiyur to Mamallapuram, Tamil Nadu",
+ "osm_downloaded_utc": "2026-12-26T08:46:21+00:00",
+ "ecr_way_segments": 84,
+ "stops": 74,
+ "stops_city": 23,
+ "stops_outside_city": 51,
+ "crossing_features": 14,
+ "traffic_signals_on_road": 28,
+ "stops_no_crossing_or_signal_within_300m": 58,
+ "crossing_features_by_kind": {
+  "crossing": 14
+ },
+ "crossing_features_city": 2,
+ "crossing_features_outside_city": 12,
+ "stops_no_mapped_crossing_within_300m": 71,
+ "stops_no_mapped_crossing_within_2km": 55,
+ "stops_divided_road": 74,
+ "stops_lanes_assumed": 8,
+ "stops_without_name": 6,
+ "ecr_segments_with_maxspeed": 3,
+ "footbridges_or_underpasses": 0,
+ "checked_with_imagery": 74,
+ "checked_no_mapped_within_300m": 71,
+ "checked_no_mapped_but_crossing_visible": 36,
+ "checked_no_mapped_none_visible": 14,
+ "checked_no_mapped_unclear": 21,
+ "checked_mapped_confirmed": 3,
+ "checked_mapped_within_300m": 3,
+ "lat_range": [
+  12.6147,
+  12.9872
+ ],
+ "default_vehicle_kmh": 80.0,
+ "near_threshold_m": 300,
+ "median_nearest_m_city": 1801,
+ "median_nearest_m_outside_city": 685
+}

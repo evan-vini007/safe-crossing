@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safe Crossing - Stop finder</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <h1>Safe Crossing</h1><span class="tagline">East Coast Road (SH49), Thiruvanmiyur to Mamallapuram</span>
+    <nav><a class="here" href="index.html">1. Stop finder</a><a href="gaps.html" id="nav-gaps">2. Gap counter</a><a href="letter.html" id="nav-letter">3. Request letter</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-q">
+    <h2 id="hero-q">Can a grandmother cross here in the gap she gets?</h2>
+    <div class="hero-grid">
+      <div class="hero-controls">
+        <label class="blk" id="who-l">Who is crossing?</label>
+        <div class="seg" role="group" aria-labelledby="who-l" id="who">
+          <button type="button" data-w="adult" aria-pressed="false">Adult</button><button type="button" data-w="child" aria-pressed="false">Child</button><button type="button" data-w="elderly" aria-pressed="true">Elderly</button>
+        </div>
+        <label class="blk" for="r-speed">Vehicle speed: <span id="r-speed-v"></span> km/h</label>
+        <input type="range" id="r-speed" min="20" max="120" step="5" value="80">
+        <label class="blk" for="r-dist">Vehicle is <span id="r-dist-v"></span> m away when the person starts</label>
+        <input type="range" id="r-dist" min="50" max="400" step="10" value="200">
+        <div class="btn-row"><button type="button" class="go" id="play">Play</button> <button type="button" id="replay-reset">Reset picture</button></div>
+      </div>
+      <div>
+        <svg id="road-svg" viewBox="0 0 800 230" role="img" aria-label="Picture of one half of the road: a person crossing and a vehicle coming"></svg>
+        <div class="times">
+          <div class="fig"><span class="v" id="t-cross"></span><span class="l" id="t-cross-l">time the person needs to cross one half</span></div>
+          <div class="fig"><span class="v" id="t-veh"></span><span class="l">time until the vehicle reaches the crossing</span></div>
+        </div>
+        <p id="verdict" class="wait" aria-live="polite"></p>
+        <p class="small"><b>This picture explains the sum. Never use it to decide when to cross.</b> Crossing time = width / walking speed + starting delay (from calc.js).
+          The picture is speeded up <span id="speedup"></span> and stops when the vehicle reaches the crossing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="sat-h">
+    <h2 id="sat-h" style="margin-top:0">We checked every stop on satellite images</h2>
+    <p>Bus stops on the ECR and the distance to the nearest <b>mapped</b> pedestrian crossing, footbridge or underpass (OpenStreetMap, saved on <span id="osm-date"></span>).
+      Of the <span id="ver-n"></span> stops with no mapped crossing within 300 m:</p>
+    <div class="satbar" id="satbar" role="img"></div>
+    <div class="satkey" id="satkey"></div>
+    <p class="note">Map data can be incomplete. "No mapped crossing" does not mean the road has nowhere marked to cross. We checked all 74 stops by eye on satellite images. Of the 71 stops with no mapped crossing within 300 m,
+      <span id="ver-zebra"></span> had zebra marks visible nearby, <span id="ver-none"></span> had none visible and <span id="ver-unc"></span> were unclear.
+      The ranking puts "none visible" stops first. Always check on site.</p>
+    <p id="summary" class="sign" style="font-size:19px"></p>
+  </section>
+
+  <div class="row">
+    <div class="col-map">
+      <div id="map"></div>
+      <ul class="key" id="map-key"></ul>
+    </div>
+    <div class="col-main">
+      <div id="detail" class="panel"><p>Select a stop on the map or in the table.</p></div>
+
+      <details id="assume-box">
+        <summary>Assumptions (you can change these)</summary>
+        <div class="inner">
+          <div class="table-wrap">
+          <table id="assume">
+            <thead><tr><th>Person</th><th>Walking speed (m/s)</th><th>Starting delay (s)</th><th class="hide-sm">Source</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          </div>
+          <p>Vehicle speed <input type="number" id="veh" min="10" max="150" step="5"> km/h
+            &nbsp; Lane width <input type="number" id="lane" min="2.5" max="5" step="0.25"> m
+            &nbsp; "Near" means within <input type="number" id="near" min="50" max="2000" step="50"> m
+            &nbsp; <button id="reset">Reset</button></p>
+          <p class="small">Vehicle speed is not measured. The map has a speed limit on only <span id="maxsp"></span> of <span id="nseg"></span> ECR segments. 80 km/h is our assumption for this divided road.
+            Road width is lanes x lane width unless the map gives a width. Sources are in README.md.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <h2>Ranked stops</h2>
+  <div class="filters" id="filters" role="group" aria-label="Show stops"></div>
+  <details>
+    <summary>Ranking rule</summary>
+    <div class="inner">
+      <p class="small"><b>Ranking rule:</b> first the satellite image check: stops with no mapped crossing within the "near" distance and
+        <b>none visible</b> in the images, then those where the images are <b>unclear</b>, then stops where a crossing is visible or mapped.
+        Inside each group, the map rule: (1) no mapped crossing within the "near" distance first;
+        (2) then farther from the nearest mapped crossing ("none within 2 km" counts as farthest);
+        (3) then longer elderly crossing time. "Map rank" is the rank from the map rule alone. This is a list for checking, not a crash probability.</p>
+    </div>
+  </details>
+  <div class="table-wrap">
+  <table id="stops">
+    <thead><tr><th class="num">Rank</th><th class="num">Map rank</th><th>Stop (name in map)</th><th class="hide-sm">Part</th><th class="hide-sm">Road</th>
+      <th class="num">Nearest mapped crossing (m)</th><th class="num hide-sm">Nearest mapped signal (m)</th>
+      <th class="num hide-sm">Elderly: gap needed per half (s)</th><th>Satellite image check</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  </div>
+</main>
+<footer>
+  Map data &copy; OpenStreetMap contributors (ODbL). Code: Code Rangers, VSB College of Engineering Technical Campus. This page needs no internet. See README.md for sources and limits.
+</footer>
+<script src="js/data.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/map.js"></script>
+<script src="js/road.js"></script>
+<script src="js/finder.js"></script>
+</body>
+</html>

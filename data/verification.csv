@@ -1,0 +1,75 @@
+osm_node,map_rank,name_in_map,map_says,imagery_result,what_was_seen,date_checked,image_group,round
+3259616908,1,Sulerikadu,no mapped crossing within 2 km,unclear,possible zebra marks at side-road junction about 70 m north,2026-12-26,g01,first 10
+3261250561,2,Sulerikadu,no mapped crossing within 2 km,unclear,"hazy image; possible zebra marks about 25 m south and 60 m north, cannot confirm",2026-12-26,g01,second round
+1457114934,3,Kottivakkam,no mapped crossing within 2 km,unclear,dense traffic covers the road; no marks can be confirmed,2026-12-26,g02,second round
+3247388390,4,Kottivakkam,no mapped crossing within 2 km,unclear,dense traffic covers the road; no marks can be confirmed,2026-12-26,g02,second round
+3262998692,5,Pallavakkam,no mapped crossing within 2 km,crossing visible,zebra marks about 50 m north at a side-road junction,2026-12-26,g03,second round
+368390910,6,Muttukaadu,no mapped crossing within 2 km,crossing visible,zebra marks at side-road junction about 40 m north,2026-12-26,g04,first 10
+1453592060,7,Arsasi Mandi,no mapped crossing within 2 km,unclear,"busy junction, traffic covers the road",2026-12-26,g05,second round
+1457114942,8,Kottivakkam,no mapped crossing within 2 km,unclear,dense traffic covers the road; no marks can be confirmed,2026-12-26,g02,second round
+2154131506,9,(no name in map),no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g06,second round
+2376337518,10,Mammallapuram Byepass,no mapped crossing within 2 km,unclear,road works at the bypass junction; layout changing,2026-12-26,g07,second round
+3247310920,11,Thiruvanmiyur RTO,no mapped crossing within 2 km,unclear,road hidden by trees; cannot tell,2026-12-26,g08,first 10
+3247394198,12,Kotivakkam,no mapped crossing within 2 km,unclear,dense traffic covers the road; no marks can be confirmed,2026-12-26,g02,second round
+3247406935,13,Chinna Neelankarai,no mapped crossing within 2 km,unclear,dense traffic covers the road,2026-12-26,g09,second round
+3247410861,14,Vettuvankeni,no mapped crossing within 2 km,unclear,dense traffic covers the road,2026-12-26,g10,second round
+3247419936,15,Injambakkam,no mapped crossing within 2 km,none visible,no zebra marks seen within about 200 m,2026-12-26,g11,first 10
+3247421162,16,Saibaba,no mapped crossing within 2 km,none visible,no zebra marks seen within about 180 m,2026-12-26,g12,second round
+3247421163,17,Neelankarai,no mapped crossing within 2 km,unclear,dense traffic covers the road,2026-12-26,g10,second round
+3247422104,18,Injambakkam,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g11,second round
+3258047153,19,Nainar Depot,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g13,second round
+3258049393,20,Uthandi,no mapped crossing within 2 km,crossing visible,zebra marks about 50 m north of rank 20 and about 30 m from rank 42,2026-12-26,g14,second round
+3258059445,21,MGM,no mapped crossing within 2 km,crossing visible,zebra marks about 15 m north of the stop,2026-12-26,g15,second round
+3258069508,22,Yellow Board,no mapped crossing within 2 km,crossing visible,zebra marks about 90 m north,2026-12-26,g16,second round
+3259348351,23,Boat House,no mapped crossing within 2 km,crossing visible,zebra marks about 180 m north,2026-12-26,g17,second round
+3259351985,24,Puthukalpakkam,no mapped crossing within 2 km,crossing visible,zebra marks next to the stop,2026-12-26,g18,second round
+3259352014,25,Periya Nemmili,no mapped crossing within 2 km,crossing visible,zebra marks at the stop; shelters on both sides,2026-12-26,g19,first 10
+3259612618,26,Pattipulam Kaavamaram,no mapped crossing within 2 km,none visible,no zebra marks seen within about 200 m,2026-12-26,g20,first 10
+3259616260,27,Peroor,no mapped crossing within 2 km,crossing visible,"zebra marks at rank 27, about 80 m north of rank 38",2026-12-26,g21,second round
+3259625476,28,Nemmili Saibaba,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g22,second round
+3259631204,29,Krishnan Colony,no mapped crossing within 2 km,crossing visible,zebra marks at the stop junction,2026-12-26,g23,first 10
+3259631242,30,Pattipulam Tea Kadai,no mapped crossing within 2 km,crossing visible,zebra marks next to the stop,2026-12-26,g24,second round
+3259632242,31,Nemmili Saibaba,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g25,second round
+3259640873,32,Pattipulam Colony,no mapped crossing within 2 km,crossing visible,zebra marks about 50 m north,2026-12-26,g26,second round
+3259654159,33,Ilanthoppu,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g27,second round
+3259658174,34,Mammallapuram Byepass,no mapped crossing within 2 km,unclear,road works at the bypass junction; layout changing,2026-12-26,g07,second round
+3261248252,35,Ilanthoppu,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g27,second round
+3261249518,36,Nemmili Saibaba,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g25,second round
+3261249563,37,Pattipulam Kaavamaram,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g20,second round
+3261251123,38,Peroor,no mapped crossing within 2 km,crossing visible,"zebra marks at rank 27, about 80 m north of rank 38",2026-12-26,g21,second round
+3261253463,39,Boat House,no mapped crossing within 2 km,crossing visible,zebra marks about 180 m north,2026-12-26,g17,second round
+3261257466,40,(no name in map),no mapped crossing within 2 km,crossing visible,zebra marks about 70 m south,2026-12-26,g28,second round
+3261261651,41,Nainar Depot,no mapped crossing within 2 km,none visible,road clearly visible; no zebra marks within about 180 m,2026-12-26,g13,second round
+3261262160,42,Uthandi,no mapped crossing within 2 km,crossing visible,zebra marks about 50 m north of rank 20 and about 30 m from rank 42,2026-12-26,g14,second round
+3262960162,43,Saibaba,no mapped crossing within 2 km,none visible,no zebra marks seen within about 180 m,2026-12-26,g12,second round
+3262970161,44,Chinna Neelankarai,no mapped crossing within 2 km,unclear,dense traffic covers the road,2026-12-26,g09,second round
+3936181436,45,(no name in map),no mapped crossing within 2 km,crossing visible,zebra marks about 55 m west at a junction,2026-12-26,g29,second round
+3937174679,46,Muthalai Pannai,no mapped crossing within 2 km,crossing visible,zebra marks at the stop,2026-12-26,g30,second round
+5332423915,47,Buhari Hotel Bus Stop,no mapped crossing within 2 km,unclear,dense traffic covers the road,2026-12-26,g31,second round
+5332440110,48,Thiruvanmiyur RTO,no mapped crossing within 2 km,unclear,trees and traffic hide the road,2026-12-26,g08,second round
+5631301120,49,Muttukaadu,no mapped crossing within 2 km,crossing visible,zebra marks about 40 m north at a side-road junction,2026-12-26,g04,second round
+7169841061,50,Muthalai Pannai,no mapped crossing within 2 km,crossing visible,zebra marks at the stop,2026-12-26,g30,second round
+7170102888,51,Muttukaadu,no mapped crossing within 2 km,crossing visible,zebra marks about 40 m north at a side-road junction,2026-12-26,g04,second round
+7765336946,52,School for Physically Challenged,no mapped crossing within 2 km,crossing visible,zebra marks at the stop,2026-12-26,g32,second round
+7765336956,53,(no name in map),no mapped crossing within 2 km,crossing visible,zebra marks at the stop,2026-12-26,g32,second round
+11601577569,54,Bus to Pondicherry,no mapped crossing within 2 km,unclear,road works at the bypass junction; layout changing,2026-12-26,g07,second round
+14041561168,55,(no name in map),no mapped crossing within 2 km,crossing visible,zebra marks about 50 m north of rank 20 and about 30 m from rank 42,2026-12-26,g14,second round
+7170102954,56,Panaiyur,nearest mapped crossing 1964 m,unclear,possible faint marks about 125 m south; cannot confirm,2026-12-26,g33,second round
+3261262339,57,VGP,nearest mapped crossing 1809 m,unclear,dense traffic covers the road,2026-12-26,g34,second round
+3258044670,58,VGP,nearest mapped crossing 1801 m,unclear,dense traffic covers the road,2026-12-26,g34,second round
+3258058365,59,Muthukaadu,nearest mapped crossing 1646 m,crossing visible,zebra marks about 20 m north,2026-12-26,g35,second round
+3261260258,60,Ragas,nearest mapped crossing 1518 m,crossing visible,zebra marks about 155 m north,2026-12-26,g36,second round
+3258057378,61,Ragas,nearest mapped crossing 1514 m,crossing visible,zebra marks about 155 m north,2026-12-26,g36,second round
+3261264219,62,Water Tank,nearest mapped crossing 1168 m,crossing visible,zebra marks next to both stops,2026-12-26,g37,second round
+3258044158,63,Water Tank,nearest mapped crossing 1073 m,crossing visible,zebra marks next to both stops,2026-12-26,g37,second round
+3259348641,64,Semmancherikuppam,nearest mapped crossing 882 m,crossing visible,zebra marks at junction about 150 m north-west,2026-12-26,g38,first 10
+3259351069,65,Therukupattu,nearest mapped crossing 839 m,crossing visible,zebra marks about 30 m north,2026-12-26,g39,second round
+3261251961,66,Therukupattu,nearest mapped crossing 835 m,crossing visible,zebra marks about 30 m north,2026-12-26,g39,second round
+3258047142,67,(no name in map),nearest mapped crossing 770 m,unclear,"busy junction, traffic covers the road",2026-12-26,g40,second round
+3261251830,68,Chemmanchery Bus Stop,nearest mapped crossing 685 m,crossing visible,zebra marks about 50 m south,2026-12-26,g41,second round
+3261257465,69,Meera Nagar,nearest mapped crossing 496 m,crossing visible,zebra marks at the stops,2026-12-26,g42,second round
+3258057380,70,Meera Nagar,nearest mapped crossing 492 m,crossing visible,zebra marks at the stops,2026-12-26,g42,second round
+3258057379,71,Kanathur,nearest mapped crossing 483 m,crossing visible,zebra marks about 10 m north,2026-12-26,g43,second round
+3261251802,72,Thiruvidhanthai,nearest mapped crossing 18 m,crossing visible,zebra marks about 45 m north and 55 m south,2026-12-26,g44,first 10
+3259350322,73,Thiruvidhanthai,nearest mapped crossing 17 m,crossing visible,zebra marks about 45 m north and 55 m south,2026-12-26,g44,second round
+3259350074,74,Kovalam Bye pass,nearest mapped crossing 2 m,crossing visible,zebra marks next to the stop at signal junction,2026-12-26,g45,first 10

@@ -1,0 +1,16 @@
+{
+ "city": {
+  "road_km_approx": 11.5,
+  "mapped_crossings": 2,
+  "mapped_signals": 24,
+  "mapped_crossings_per_km": 0.17,
+  "stops": 23
+ },
+ "outside city": {
+  "road_km_approx": 32.3,
+  "mapped_crossings": 12,
+  "mapped_signals": 4,
+  "mapped_crossings_per_km": 0.37,
+  "stops": 51
+ }
+}

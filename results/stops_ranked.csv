@@ -1,0 +1,75 @@
+﻿rank,map_rank,name,lat,lon,part,divided,lanes,lanes_source,width_m,nearest_m,nearest_kind,nearest_osm,nearest_signal_m,elderly_detour_min,osm,adult_time_s,child_time_s,elderly_time_s,elderly_clear_m_at_80kmh,stages,imagery_result,imagery_date
+1,9,(no name in map),12.659263,80.208809,outside city,True,2,map,7.0,,,,,,node/2154131506,7.6,10.0,10.22,227,2,none visible,2026-12-26
+2,15,Injambakkam,12.92734,80.251421,city,True,2,map,7.0,,,,196,,node/3247419936,7.6,10.0,10.22,227,2,none visible,2026-12-26
+3,16,Saibaba,12.938455,80.252815,city,True,2,map,7.0,,,,32,,node/3247421162,7.6,10.0,10.22,227,2,none visible,2026-12-26
+4,18,Injambakkam,12.927345,80.251451,city,True,2,map,7.0,,,,195,,node/3247422104,7.6,10.0,10.22,227,2,none visible,2026-12-26
+5,19,Nainar Depot,12.877493,80.24381,outside city,True,2,map,7.0,,,,,,node/3258047153,7.6,10.0,10.22,227,2,none visible,2026-12-26
+6,26,Pattipulam Kaavamaram,12.661715,80.209218,outside city,True,2,map,7.0,,,,,,node/3259612618,7.6,10.0,10.22,227,2,none visible,2026-12-26
+7,28,Nemmili Saibaba,12.698104,80.221022,outside city,True,2,map,7.0,,,,,,node/3259625476,7.6,10.0,10.22,227,2,none visible,2026-12-26
+8,31,Nemmili Saibaba,12.693673,80.219149,outside city,True,2,map,7.0,,,,,,node/3259632242,7.6,10.0,10.22,227,2,none visible,2026-12-26
+9,33,Ilanthoppu,12.654202,80.206598,outside city,True,2,map,7.0,,,,,,node/3259654159,7.6,10.0,10.22,227,2,none visible,2026-12-26
+10,35,Ilanthoppu,12.654589,80.206826,outside city,True,2,map,7.0,,,,,,node/3261248252,7.6,10.0,10.22,227,2,none visible,2026-12-26
+11,36,Nemmili Saibaba,12.693407,80.218954,outside city,True,2,map,7.0,,,,,,node/3261249518,7.6,10.0,10.22,227,2,none visible,2026-12-26
+12,37,Pattipulam Kaavamaram,12.661723,80.20923,outside city,True,2,map,7.0,,,,,,node/3261249563,7.6,10.0,10.22,227,2,none visible,2026-12-26
+13,41,Nainar Depot,12.87788,80.243816,outside city,True,2,map,7.0,,,,,,node/3261261651,7.6,10.0,10.22,227,2,none visible,2026-12-26
+14,43,Saibaba,12.938479,80.252606,city,True,2,map,7.0,,,,31,,node/3262960162,7.6,10.0,10.22,227,2,none visible,2026-12-26
+15,1,Sulerikadu,12.705041,80.223687,outside city,True,4,map,14.0,,,,,,node/3259616908,13.2,17.0,17.43,387,2,unclear,2026-12-26
+16,2,Sulerikadu,12.705124,80.223654,outside city,True,4,map,14.0,,,,,,node/3261250561,13.2,17.0,17.43,387,2,unclear,2026-12-26
+17,3,Kottivakkam,12.969085,80.25777,city,True,3,map,10.5,,,,333,,node/1457114934,10.4,13.5,13.82,307,2,unclear,2026-12-26
+18,4,Kottivakkam,12.969476,80.257895,city,True,3,map,10.5,,,,378,,node/3247388390,10.4,13.5,13.82,307,2,unclear,2026-12-26
+19,7,Arsasi Mandi,12.963919,80.256481,city,True,2,assumed,7.0,,,,251,,node/1453592060,7.6,10.0,10.22,227,2,unclear,2026-12-26
+20,8,Kottivakkam,12.969405,80.257615,city,True,2,assumed,7.0,,,,363,,node/1457114942,7.6,10.0,10.22,227,2,unclear,2026-12-26
+21,10,Mammallapuram Byepass,12.62807,80.194302,outside city,True,2,map,7.0,,,,,,node/2376337518,7.6,10.0,10.22,227,2,unclear,2026-12-26
+22,11,Thiruvanmiyur RTO,12.976686,80.259059,city,True,2,assumed,7.0,,,,115,,node/3247310920,7.6,10.0,10.22,227,2,unclear,2026-12-26
+23,12,Kotivakkam,12.96954,80.257589,city,True,2,assumed,7.0,,,,377,,node/3247394198,7.6,10.0,10.22,227,2,unclear,2026-12-26
+24,13,Chinna Neelankarai,12.95405,80.255212,city,True,2,map,7.0,,,,44,,node/3247406935,7.6,10.0,10.22,227,2,unclear,2026-12-26
+25,14,Vettuvankeni,12.950477,80.255049,city,True,2,map,7.0,,,,43,,node/3247410861,7.6,10.0,10.22,227,2,unclear,2026-12-26
+26,17,Neelankarai,12.949659,80.254723,city,True,2,map,7.0,,,,53,,node/3247421163,7.6,10.0,10.22,227,2,unclear,2026-12-26
+27,34,Mammallapuram Byepass,12.627955,80.194696,outside city,True,2,map,7.0,,,,,,node/3259658174,7.6,10.0,10.22,227,2,unclear,2026-12-26
+28,44,Chinna Neelankarai,12.9545,80.255084,city,True,2,map,7.0,,,,8,,node/3262970161,7.6,10.0,10.22,227,2,unclear,2026-12-26
+29,47,Buhari Hotel Bus Stop,12.942029,80.253306,city,True,2,map,7.0,,,,368,,node/5332423915,7.6,10.0,10.22,227,2,unclear,2026-12-26
+30,48,Thiruvanmiyur RTO,12.976764,80.259203,city,True,2,assumed,7.0,,,,107,,node/5332440110,7.6,10.0,10.22,227,2,unclear,2026-12-26
+31,54,Bus to Pondicherry,12.627703,80.19414,outside city,True,2,map,7.0,,,,,,node/11601577569,7.6,10.0,10.22,227,2,unclear,2026-12-26
+32,56,Panaiyur,12.886917,80.245757,city,True,2,map,7.0,1964,crossing,node/14492137227,1198,67.5,node/7170102954,7.6,10.0,10.22,227,2,unclear,2026-12-26
+33,57,VGP,12.920583,80.251487,city,True,2,map,7.0,1809,crossing,node/14492137228,942,62.2,node/3261262339,7.6,10.0,10.22,227,2,unclear,2026-12-26
+34,58,VGP,12.920538,80.251336,city,True,2,map,7.0,1801,crossing,node/14492137228,947,61.9,node/3258044670,7.6,10.0,10.22,227,2,unclear,2026-12-26
+35,67,(no name in map),12.897592,80.247484,city,True,2,map,7.0,770,crossing,node/14492137227,3,26.5,node/3258047142,7.6,10.0,10.22,227,2,unclear,2026-12-26
+36,5,Pallavakkam,12.96126,80.256208,city,True,3,map,10.5,,,,42,,node/3262998692,10.4,13.5,13.82,307,2,crossing visible,2026-12-26
+37,6,Muttukaadu,12.823862,80.240129,outside city,True,2,map,7.0,,,,,,node/368390910,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+38,20,Uthandi,12.868903,80.243591,outside city,True,2,map,7.0,,,,,,node/3258049393,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+39,21,MGM,12.825668,80.24032,outside city,True,2,map,7.0,,,,,,node/3258059445,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+40,22,Yellow Board,12.817838,80.240535,outside city,True,2,map,7.0,,,,,,node/3258069508,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+41,23,Boat House,12.805951,80.242952,outside city,True,2,map,7.0,,,,,,node/3259348351,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+42,24,Puthukalpakkam,12.730501,80.233047,outside city,True,2,map,7.0,,,,,,node/3259351985,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+43,25,Periya Nemmili,12.726187,80.231323,outside city,True,2,map,7.0,,,,,,node/3259352014,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+44,27,Peroor,12.718769,80.228243,outside city,True,2,map,7.0,,,,,,node/3259616260,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+45,29,Krishnan Colony,12.68913,80.217208,outside city,True,2,map,7.0,,,,,,node/3259631204,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+46,30,Pattipulam Tea Kadai,12.686408,80.216092,outside city,True,2,map,7.0,,,,,,node/3259631242,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+47,32,Pattipulam Colony,12.681216,80.214298,outside city,True,2,map,7.0,,,,,,node/3259640873,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+48,38,Peroor,12.718134,80.227886,outside city,True,2,map,7.0,,,,,,node/3261251123,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+49,39,Boat House,12.806269,80.24301,outside city,True,2,map,7.0,,,,,,node/3261253463,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+50,40,(no name in map),12.827618,80.240322,outside city,True,2,map,7.0,,,,,,node/3261257466,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+51,42,Uthandi,12.867901,80.243363,outside city,True,2,map,7.0,,,,,,node/3261262160,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+52,45,(no name in map),12.619018,80.180267,outside city,True,2,map,7.0,,,,,,node/3936181436,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+53,46,Muthalai Pannai,12.743878,80.238393,outside city,True,2,map,7.0,,,,,,node/3937174679,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+54,49,Muttukaadu,12.823859,80.240231,outside city,True,2,map,7.0,,,,,,node/5631301120,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+55,50,Muthalai Pannai,12.743858,80.238459,outside city,True,2,map,7.0,,,,,,node/7169841061,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+56,51,Muttukaadu,12.823854,80.240208,outside city,True,2,map,7.0,,,,,,node/7170102888,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+57,52,School for Physically Challenged,12.812887,80.242539,outside city,True,2,assumed,7.0,,,,,,node/7765336946,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+58,53,(no name in map),12.812749,80.242336,outside city,True,2,map,7.0,,,,,,node/7765336956,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+59,55,(no name in map),12.86864,80.243452,outside city,True,2,map,7.0,,,,,,node/14041561168,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+60,59,Muthukaadu,12.831262,80.240438,outside city,True,2,map,7.0,1646,crossing,way/1544554916,,56.6,node/3258058365,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+61,60,Ragas,12.859842,80.241834,outside city,True,2,map,7.0,1518,crossing,way/1544554916,,52.2,node/3261260258,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+62,61,Ragas,12.859798,80.241912,outside city,True,2,assumed,7.0,1514,crossing,way/1544554916,,52.0,node/3258057378,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+63,62,Water Tank,12.914886,80.250312,city,True,3,map,10.5,1168,crossing,node/14492137228,1578,40.1,node/3261264219,10.4,13.5,13.82,307,2,crossing visible,2026-12-26
+64,63,Water Tank,12.914013,80.250394,city,True,2,map,7.0,1073,crossing,node/14492137228,1673,36.9,node/3258044158,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+65,64,Semmancherikuppam,12.777019,80.248982,outside city,True,2,map,7.0,882,crossing,node/7169841099,912,30.3,node/3259348641,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+66,65,Therukupattu,12.756042,80.243014,outside city,True,2,map,7.0,839,crossing,node/9032611760,,28.8,node/3259351069,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+67,66,Therukupattu,12.756082,80.243006,outside city,True,2,map,7.0,835,crossing,node/9032611760,,28.7,node/3261251961,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+68,68,Chemmanchery Bus Stop,12.778778,80.248498,outside city,True,2,map,7.0,685,crossing,node/7169841099,716,23.5,node/3261251830,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+69,69,Meera Nagar,12.841665,80.24056,outside city,True,2,map,7.0,496,crossing,way/1544554916,,17.0,node/3261257465,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+70,70,Meera Nagar,12.841696,80.240624,outside city,True,2,map,7.0,492,crossing,way/1544554916,,16.9,node/3258057380,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+71,71,Kanathur,12.850503,80.241193,outside city,True,2,assumed,7.0,483,crossing,way/1544554916,,16.6,node/3258057379,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+72,72,Thiruvidhanthai,12.763317,80.245519,outside city,True,2,map,7.0,18,crossing,node/9032611760,,0.6,node/3261251802,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+73,73,Thiruvidhanthai,12.763194,80.245471,outside city,True,2,map,7.0,17,crossing,node/9032611760,,0.6,node/3259350322,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
+74,74,Kovalam Bye pass,12.784915,80.245161,outside city,True,2,map,7.0,2,crossing,node/8721003294,9,0.1,node/3259350074,7.6,10.0,10.22,227,2,crossing visible,2026-12-26
